@@ -9,7 +9,7 @@
 ### 🛠️ Tecnologias e Ferramentas
 * **Bancos de Dados & Linguagens:** SQL (MySQL, Microsoft SQL Server), Python
 * **Análise & Visualização:** Power BI, Excel Avançado/Intermediário
-* **Automação & IA:** GPT Agents, Claude Code, Fluxos de Trabalho Automatizados
+* **Automação & IA:** GPT Agents, Claude Code, Antigravity e Fluxos de Trabalho Automatizados
 
 ---
 
