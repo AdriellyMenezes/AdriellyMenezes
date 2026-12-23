@@ -21,7 +21,7 @@
 ---
 
 ### 📫 Onde me encontrar
-* **LinkedIn:** [Adrielly Menezes Viana](COLE_SEU_LINK_DO_LINKEDIN_AQUI)
+* **LinkedIn:** [Adrielly Menezes Viana](https://www.linkedin.com/in/adriellymenezess/)
 * **E-mail:** adriellymenezes431@gmail.com
 
 
