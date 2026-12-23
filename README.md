@@ -56,7 +56,7 @@ Anteriormente, como **Auxiliar Administrativo** no **Cabana Grill Restaurante**,
 
 | Projeto | Área / Stack | Status |
 | :--- | :--- | :---: |
-| [**🐾 Banco de Dados — Clínica Veterinária VidaPet**](https://github.com/AdriellyMenezes/projeto-banco-dados-clinica-veterinaria) <br> *Modelagem MER/DER (12 tabelas), integridade referencial, CRUD e 10 consultas analíticas de gestão clínica e financeira.* | `MySQL` · `SQL` · `Modelagem` · `Workbench` | ✅ Publicado |
+| [**🐾 Tratamento, Modelagem e Análise de Dados — Clínica Veterinária**](https://github.com/AdriellyMenezes/projeto-banco-dados-clinica-veterinaria) <br> *Tratamento e estruturação de dados (12 tabelas MER/DER), integridade referencial, CRUD e 10 consultas analíticas de gestão clínica e financeira.* | `MySQL` · `SQL` · `Modelagem` · `Workbench` | ✅ Publicado |
 | *Em breve: Dashboard Executivo de Dados* | `Power BI` · `DAX` · `Excel` | 🔄 Em preparação |
 | *Em breve: Automação & Relatórios com IA* | `Python` · `GPT Agents` · `Claude Code` | 🔄 Em preparação |
 
